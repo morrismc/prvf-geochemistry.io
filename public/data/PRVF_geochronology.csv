@@ -1,0 +1,23 @@
+Sample_ID,Unit,Group,Latitude,Longitude,Method,Age_Ma,Precision_Ma,Source,Lithology
+98-Bi-1553,Tertiary sediments,,45.398923,-118.005868,40Ar/39Ar,7.5,0.11,"Ferns and others, 2001",Ash
+98-Mad-153,Tamarack Mountain,Powder River Volcani,45.145354,-118.030372,40Ar/39Ar,3.18,0.15,"Ferns and others, 2001",Andesite
+,Sugarloaf,Powder River Volcani,45.443441,-118.216383,K-Ar,6.54,0.14,"Kienle, 1979",Basaltic trachyandesite
+,Sugarloaf,Powder River Volcani,45.459807,-118.236355,K-Ar,7.26,0.11,"Kienle, 1979",basaltic trachyandesite
+,Sugarloaf,Powder River Volcani,45.479216,-118.165174,K-Ar,7.32,0.15,"Kienle, 1979",Trachyandesite
+SV-10,Mt Emily,Powder River Volcani,45.431759,-118.091211,40Ar/39Ar,13.38,0.24,"Ferns and Madin, 1999",Dacite
+Terry Well,,,45.35455,-118.01646,40Ar/39Ar,3.1,0.3,"Van Tassell and others, 2",Ash
+97-CC-122,Ramo Flat,Powder River Volcani,45.187749,-117.868997,40Ar/39Ar,13.15,0.67,"Ferns and others, 2005",basaltic andesite
+01-LG-02,,Saddle Mountains Bas,45.732567,-117.871664,40Ar/39Ar,13.64,0.17,"Ferns and others, 2005",Basalt
+TF-75,Buckhorn Springs,Grande Ronde Basalt,45.09702,-118.077123,40Ar/39Ar,15.5,0.1,"Madin, 2001",Basalt
+TF-145c,Fiddlers Hell,Grande Ronde Basalt,45.103144,-118.051491,40Ar/39Ar,15.54,0.1,"Madin, 2001",Andesite
+15,Mt Fanny,Powder River Volcani,45.307461,-117.729199,40Ar/39Ar,11.8,0.9,"Madin, 2001",Dacite
+5,Horseshoe Basin,Powder River Volcani,45.296801,-117.662403,40Ar/39Ar,10.8,0.18,"McConnell and others, 200",Basanite
+Rockwall,Rock Wall andesite,Powder River Volcani,45.624564,-117.939858,40Ar/39Ar,10.4,0.9,"McConnell and others, 200",Andesite
+99-LG-59,Mt Harris,Powder RiverVolcanic,45.443802,-117.90271,40Ar/39Ar,11.9,0.12,"McConnell and others, 200",Dacite
+DB86-001,,Powder River Volcani,44.939812,-117.685432,40Ar/39Ar,13.7,0.1,"Bailey, 1990",Olivine Basalt
+DB86-029,,Powder River Volcani,44.884227,-117.713416,40Ar/39Ar,14.4,0.2,"Bailey, 1990",Basalt
+DB86-050,,Powder River Volcani,44.978075,-117.663349,,13.1,0.2,"Bailey, 1990",Dacite
+DB86-208,,Powder River Volcani,45.081487,-117.85689,40Ar/39Ar,13.3,0.8,"Bailey, 1990",Basalt
+DB87-310,Sawtooth Crater,Powder River Volcani,44.971221,-117.544551,40Ar/39Ar,13.0,0.1,"Bailey, 1990",Andesite
+DB87-344a,,Powder River Volcani,44.823629,-117.592369,40Ar/39Ar,24.6,0.2,"Bailey, 1990",Alkali Basalt
+DB87-355a,,,44.787158,-117.573045,40Ar/39Ar,14.8,0.2,"Bailey, 1990",Rhyolite
